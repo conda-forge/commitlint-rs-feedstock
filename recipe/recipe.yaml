@@ -1,6 +1,6 @@
 context:
   name: commitlint-rs
-  version: "0.2.4"
+  version: "0.2.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/keisukeyamashita/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1110a11d5f1635457dbdbf0dbfe63d471f1b7751ce825c8fc9878a86ae134935
+  sha256: dfa42725e655430611f2a46ada8667dfe7e73aa74d149b1f216683f4564433f1
 
 build:
   number: 0
